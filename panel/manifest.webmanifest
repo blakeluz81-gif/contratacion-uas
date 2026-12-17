@@ -1,6 +1,6 @@
 {
  "name": "Validación UAS",
- "short_name": "Contratación UAS",
+ "short_name": "Validación UAS",
  "start_url": "/contratacion-uas/panel/",
  "display": "standalone",
  "background_color": "#141416",
@@ -16,5 +16,7 @@
    "sizes": "512x512",
    "type": "image/png"
   }
- ]
+ ],
+ "scope": "/contratacion-uas/panel/",
+ "id": "/contratacion-uas/panel/"
 }
