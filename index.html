@@ -12,6 +12,15 @@
 <meta name="theme-color" content="#7b1e3a">
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#7b1e3a;color:#fff;font-family:system-ui,sans-serif;text-align:center}
 img{width:120px;height:120px;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.3)}a{color:#f3e3bd;font-weight:700}p{font-size:17px}</style>
-</head><body><div><img src="icono-512.png" alt=""><p>Abriendo Contratación UAS…</p><p><a id="ir" href="https://script.google.com/macros/s/AKfycbw8jQPmgWx1PxkTftfb77hRsbiCVTpbHKloxsmgzeOF13gY0tfZjso3d4K_OuEl0BBF0w/exec">Toque aquí si no se abre</a></p></div>
-<script>setTimeout(function(){location.replace(document.getElementById('ir').href);},600);</script>
+</head><body><div style="padding:24px;max-width:420px">
+<img src="icono-512.png" alt="">
+<h1 style="font-size:24px;margin:18px 0 6px">Contratación UAS</h1>
+<div id="guia"><p>Para tenerla como app en su celular:</p>
+<p style="background:#ffffff1f;border-radius:12px;padding:12px;text-align:left;line-height:1.6"><b>iPhone:</b> toque <b>Compartir</b> (cuadro con flecha) › <b>Agregar a inicio</b>.<br><b>Android:</b> toque el menú <b>⋮</b> › <b>Agregar a pantalla principal</b>.</p></div>
+<p><a id="ir" href="https://script.google.com/macros/s/AKfycbw8jQPmgWx1PxkTftfb77hRsbiCVTpbHKloxsmgzeOF13gY0tfZjso3d4K_OuEl0BBF0w/exec" style="display:inline-block;background:#fff;color:#7b1e3a;text-decoration:none;padding:14px 28px;border-radius:12px;font-size:18px">Entrar a la plataforma →</a></p></div>
+<script>
+// Si se abrió desde el ícono de la pantalla de inicio, entra directo; si se abrió en el navegador, se queda para poder agregarla.
+var app = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+if (app) { document.getElementById('guia').style.display='none'; location.replace(document.getElementById('ir').href); }
+</script>
 </body></html>
